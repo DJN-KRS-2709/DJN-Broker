@@ -8,11 +8,6 @@ permissions:
   contents: read
 
 on:
-  schedule:
-    # Weekdays during US market hours (~09:30–16:00 ET = 14:30–21:00 UTC).
-    # Runs hourly; closed-market runs self-skip via execution.respect_market_hours.
-    - cron: '0 14,15,16,17,18,19,20 * * 1-5'
-  
   # Allow manual trigger anytime
   workflow_dispatch:
 

@@ -92,8 +92,8 @@ reddit:
   limit_per_sub: 25
 
 alpaca:
-  paper_trading: false  # LIVE trading - real money
-  use_alpaca: true     # Set to false to use paper simulation instead
+  paper_trading: true  # retired: safety, no live trading
+  use_alpaca: false    # retired: safety, no live trading
   
 # Dual Trading Mode — only used if you run `python dual_trading.py` (not `main.py` / not GitHub Actions)
 dual_trading:

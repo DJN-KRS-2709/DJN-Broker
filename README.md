@@ -1,3 +1,5 @@
+> **Retired (2 December 2026).** This project is no longer running. All positions were closed and automated trading is switched off. Kept for reference only.
+
 # DJN Broker - Automated Trading System 🚀
 
 An **automated trading system** with sentiment analysis, momentum strategies, and **real broker integration** via Alpaca.
